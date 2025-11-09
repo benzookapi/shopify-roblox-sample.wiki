@@ -19,4 +19,9 @@
 https://github.com/user-attachments/assets/46fd52a3-17c9-48b9-8e00-68417b390da0
 
 
+## Blocking message for non eligible players
+![roblox-blocking-message](https://github.com/user-attachments/assets/599bc8df-af28-49b9-92dc-81d99623c187)
+
+
+
  
